@@ -1,0 +1,37 @@
+ <html>
+
+<head>
+<title> CSS basic </title>
+<style>
+h3{color:blue;
+font-size:40px;
+text-align:center;
+}
+#ele1{
+background-color:rgba(200,0,0,0.5);
+}
+#ele2{
+background-color:rgba(0,200,0,0.5);
+}
+#ele3{
+background-color:rgba(0,0,200,0.5);
+}
+p{text-align:center;
+}
+</style>
+</head>
+<body>
+<h3> CSS Style Sheet </h3>
+
+<p> CSS stand for cascading style sheet.it is a language used to style and design web page.While html privides the structure of a webpage.<br>
+CSS control how it looks-color, layout,font ,spacing and responsiveness. <br><br>
+
+<b id="ele1"> Inline CSS: </b>It is used when yuo want to apply to only one specific element <br>
+
+<b id="ele2"> Internal CSS: </b>Internal CSS means writing CSS inside the same html file in the tag <br>
+
+<b id="ele3"> EXternal CSS: </b>External CSS means writing CSS in a seprate CSS file and linking it with the html file
+</p>
+
+</body>
+</html>

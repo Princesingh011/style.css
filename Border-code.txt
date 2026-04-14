@@ -1,0 +1,25 @@
+<html>
+<head>
+<style>
+h2{border:5px solid red;
+    margin-top:50px;
+      margin-left:50px;
+       margin-right:50px;
+        margin-bottom:50px;}
+
+p{border:thick solid;
+    margin:50px;}
+
+h3{border:medium solid;
+    margin:50px;}
+
+</style>
+</head>
+<body>
+
+<h2> I am solod border </h2>
+<p> I am dotted border </p>
+<h3> I am dashed border </h3>
+
+</body>
+</html>

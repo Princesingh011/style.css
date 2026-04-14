@@ -1,0 +1,30 @@
+<html>
+<head>
+<title> Car login form </title>
+<style>
+.nav1{background-color:pink;
+        height:40px;
+        margin-top:50px;}
+
+ul,li{display:inline;
+      font-size:25px;
+       margin:50px;}
+a{text-decoration:none;
+   color:white;
+   text-shadow:2px 3px 4px black;}
+    a:link{color:white;}
+      a:hover{color:yellow;}
+
+</style>
+</head>
+<body>
+<nav class="nav1">
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">About us</a></li>
+<li><a href="#">Programs</a></li>
+<li><a href="#">Campus</a></li>
+</ul>
+</nav>
+</body>
+</html?
